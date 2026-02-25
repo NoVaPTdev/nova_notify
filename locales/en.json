@@ -1,0 +1,53 @@
+{
+	"settings": {
+		"title": "Settings",
+		"notification": "Notification",
+		"categories": {
+			"general": "General",
+			"customization": "Customization"
+		},
+		"servername": "Server Name",
+		"theme": {
+			"title": "Theme",
+			"light": "Light",
+			"dark": "Dark",
+			"dynamic": "Dynamic",
+			"description": "Adjusts the theme of the notification.",
+			"dynamicDescription": "Dark mode during the day, light mode in the evening."
+		},
+		"backgroundBlur": {
+			"title": "Background Blur",
+			"on": "On",
+			"off": "Off",
+			"description": "Adjusts the background blur of general notification."
+		},
+		"soundEffect": {
+			"title": "Sound Effect",
+			"description": "Plays a tone when a notification arrives."
+		},
+		"position": {
+			"title": "Position",
+			"topLeft": "Top Left",
+			"top": "Top",
+			"topRight": "Top Right",
+			"midLeft": "Mid Left",
+			"midRight": "Mid Right",
+			"bottomLeft": "Bottom Left",
+			"bottom": "Bottom",
+			"bottomRight": "Bottom Right",
+			"description": "Adjusts the position for notification."
+		},
+		"customization": {
+			"title": "Customization",
+			"monochrome": "All - Monochrome",
+			"success": "Success",
+			"info": "Info",
+			"error": "Error",
+			"reset": "Reset to Default",
+			"description": "Customize notification appearance."
+		}
+	},
+	"notification": {
+		"test": "This is a test notification"
+	}
+}

@@ -1,0 +1,53 @@
+{
+	"settings": {
+		"title": "Ayarlar",
+		"notification": "Bildirim",
+		"categories": {
+			"general": "Genel",
+			"customization": "Özelleştirme"
+		},
+		"servername": "Server Name",
+		"theme": {
+			"title": "Tema",
+			"light": "Açık",
+			"dark": "Koyu",
+			"dynamic": "Dinamik",
+			"description": "Bildirimin temasını ayarlar.",
+			"dynamicDescription": "Gündüz koyu mod, akşam açık mod."
+		},
+		"backgroundBlur": {
+			"title": "Arka Plan Bulanıklığı",
+			"on": "Açık",
+			"off": "Kapalı",
+			"description": "Genel bildirimin arka plan bulanıklığını ayarlar."
+		},
+		"soundEffect": {
+			"title": "Ses Efekti",
+			"description": "Bildirim geldiğinde bir ses çalar."
+		},
+		"position": {
+			"title": "Konum",
+			"topLeft": "Sol Üst",
+			"top": "Üst",
+			"topRight": "Sağ Üst",
+			"midLeft": "Sol Orta",
+			"midRight": "Sağ Orta",
+			"bottomLeft": "Sol Alt",
+			"bottom": "Alt",
+			"bottomRight": "Sağ Alt",
+			"description": "Bildirimin konumunu ayarlar."
+		},
+		"customization": {
+			"title": "Özelleştirme",
+			"monochrome": "Tümü - Tek Renk",
+			"success": "Başarılı",
+			"info": "Bilgi",
+			"error": "Hata",
+			"reset": "Varsayılana Sıfırla",
+			"description": "Bildirim görünümünü özelleştirin."
+		}
+	},
+	"notification": {
+		"test": "Bu bir test bildirimidir"
+	}
+}
